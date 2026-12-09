@@ -33,10 +33,16 @@
     * Teams
     * Project Pro 2024
     * Visio Pro 2024
+  * Language
+    * Office interface languages: `en-us`, `ru-ru`, `de-de`, etc. The first one is the primary language. Press <kbd>Tab</kbd> to list all supported languages
+    * `en-gb`, `fr-ca`, `es-mx` are not available for Project and Visio
+  * ProofingTools (optional)
+    * Spell checking for languages you don't need as interface languages: `uk-ua`, `kk-kz`, etc. Languages from `-Language` already include it
+  * See [supported languages](https://learn.microsoft.com/en-us/microsoft-365-apps/deploy/overview-deploying-languages-microsoft-365-apps#languages-culture-codes-and-companion-proofing-languages)
 
   ```powershell
-  .\Download.ps1 -Branch ProPlus2024Volume -Channel PerpetualVL2024 -Components Excel, OneDrive, PowerPoint, Word
-  .\Download.ps1 -Branch O365ProPlusRetail -Channel Current -Components Excel, OneDrive, Outlook, PowerPoint, Teams, Word
+  .\Download.ps1 -Branch ProPlus2024Volume -Channel PerpetualVL2024 -Components Excel, OneDrive, PowerPoint, Word -Language en-us
+  .\Download.ps1 -Branch O365ProPlusRetail -Channel Current -Components Excel, OneDrive, Outlook, PowerPoint, Teams, Word -Language ru-ru, en-us -ProofingTools uk-ua
   ```
 
   * There won't be any messages in console while Office is being downloaded

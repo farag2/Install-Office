@@ -1,8 +1,6 @@
 <Configuration>
   <Add OfficeClientEdition="64" Channel="">
     <Product ID="">
-      <Language ID="MatchOS" />
-      <Language ID="en-us" />
       <ExcludeApp ID="Access" />
       <ExcludeApp ID="Excel" />
       <ExcludeApp ID="Groove" />
@@ -13,10 +11,6 @@
       <ExcludeApp ID="PowerPoint" />
       <ExcludeApp ID="Publisher" />
       <ExcludeApp ID="Word" />
-    </Product>
-    <Product ID="ProofingTools">
-      <Language ID="MatchOS" />
-      <Language ID="en-us" />
     </Product>
   </Add>
   <Property Name="PinIconsToTaskbar" Value="FALSE" />
