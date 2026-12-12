@@ -2,14 +2,17 @@
   <Add OfficeClientEdition="64" Channel="">
     <Product ID="">
       <ExcludeApp ID="Access" />
+      <ExcludeApp ID="Bing" />
       <ExcludeApp ID="Excel" />
       <ExcludeApp ID="Groove" />
       <ExcludeApp ID="Lync" />
       <ExcludeApp ID="OneDrive" />
       <ExcludeApp ID="OneNote" />
       <ExcludeApp ID="Outlook" />
+      <ExcludeApp ID="OutlookForWindows" />
       <ExcludeApp ID="PowerPoint" />
       <ExcludeApp ID="Publisher" />
+      <ExcludeApp ID="Teams" />
       <ExcludeApp ID="Word" />
     </Product>
   </Add>
